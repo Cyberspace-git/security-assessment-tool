@@ -1,0 +1,22 @@
+# Security Assessment Tool - Requirements
+
+# Core GUI
+tkinter  # Usually included with Python
+
+# Network and Security
+requests>=2.31.0
+dnspython>=2.4.0
+python-whois>=0.8.0
+ipaddress  # Usually included with Python
+urllib3>=2.0.0
+
+# Report Generation
+reportlab>=4.0.0  # For PDF generation (optional)
+
+# SSL/TLS
+pyopenssl>=23.2.0  # Enhanced SSL/TLS support (optional)
+
+# Additional Security Tools (optional, for enhanced functionality)
+# nmap  # Python nmap wrapper - requires nmap installed
+# shodan  # Shodan API client - requires API key
+
