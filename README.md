@@ -1,4 +1,4 @@
-# Security Assessment Tool
+# SecurityBuddy (Security Assessment Tool )
 
 A comprehensive Windows-based security assessment tool that performs information gathering, scanning, enumeration, vulnerability assessment, threat assessment, risk analysis, and report generation.
 
